@@ -3,7 +3,11 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/D:/Netbeans/AplikasiPengelolaKontak/src/database/DatabaseSetup.java</file>
+            <file>file:/D:/Netbeans/AplikasiPengelolaanKontak/src/database/DatabaseSetup.java</file>
+            <file>file:/D:/Netbeans/AplikasiPengelolaanKontak/src/view/PengelolaanKontakFrame.java</file>
+            <file>file:/D:/Netbeans/AplikasiPengelolaanKontak/src/controller/KontakController.java</file>
+            <file>file:/D:/Netbeans/AplikasiPengelolaanKontak/src/model/Kontak.java</file>
+            <file>file:/D:/Netbeans/AplikasiPengelolaanKontak/src/model/KontakDAO.java</file>
         </group>
     </open-files>
 </project-private>
